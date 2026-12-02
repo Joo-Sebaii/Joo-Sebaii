@@ -1,201 +1,274 @@
+<div align="center">
+
 # Youssef Mohamed Mahmoud
 
-### Senior Computer Science Student | AI, Machine Learning & Data Engineering
+### AI & Machine Learning | Data Engineering | Software Engineering
 
-Computer Science student at the **University of Hertfordshire** with a strong focus on **Artificial Intelligence, Machine Learning, Data Engineering, and Software Engineering**.
+**Computer Science Student @ University of Hertfordshire**
 
-I enjoy building **end-to-end AI/ML systems**, designing reliable data pipelines, and turning real-world problems into practical and scalable technical solutions.
+New Cairo, Egypt
 
-Currently expanding my expertise in **Deep Learning, MLOps, Data Engineering, AI Systems, and Machine Learning Engineering**, with a strong interest in building production-oriented solutions.
+[LinkedIn](https://linkedin.com/in/youssef-el-sebaai-757309289) · [GitHub](https://github.com/Joo-Sebaii) · [Email](mailto:y.mohamed.tech@gmail.com)
 
-My main technologies include **Python, SQL, PyTorch, Scikit-learn, PostgreSQL, dbt, Apache Airflow, FastAPI, Docker, and Git**.
+</div>
 
 ---
 
 ## About Me
 
-- Senior Computer Science student at the **University of Hertfordshire**
-- Focused on **Artificial Intelligence, Machine Learning, and Data Engineering**
-- Interested in **ML Engineering, MLOps, Deep Learning, and AI Systems**
-- Experienced in building **machine learning models and data engineering pipelines**
-- Interested in developing **production-ready and reproducible AI solutions**
-- Currently working on projects combining **Machine Learning, Data Engineering, and MLOps**
-- Open to collaborating on **AI/ML, Data Engineering, and Software Engineering projects**
+I'm a Computer Science undergraduate at the **University of Hertfordshire (GPA: 3.61/4.0)** with a strong focus on Artificial Intelligence, Machine Learning, Data Engineering, and Software Engineering.
+
+I enjoy building end-to-end intelligent systems, developing reliable data pipelines, and designing scalable software solutions that address real-world problems.
+
+My experience spans banking technology, machine learning applications, data engineering platforms, and intelligent multi-agent systems through academic projects, internships, and independent development.
+
+**Currently exploring:**
+- Machine Learning Engineering & Deep Learning
+- MLOps and Production ML Systems
+- Multi-Agent Systems & Intelligent AI Agents
+- Data Engineering & Data Warehousing
+- AI Systems Architecture
+
+Awarded the **100 Dreams for the Future Scholarship** to pursue a Bachelor's degree in Computer Science (Artificial Intelligence pathway).
+
+---
+
+## Professional Experience
+
+**Data Engineering Intern | Suez Canal Bank (SCB)**  
+*Digital Transformation Division | Summer 2026*
+
+- Designed a normalized 3NF relational data model for core banking datasets using PostgreSQL.
+- Developed modular dbt transformations and data-quality tests.
+- Implemented SQL-based data validation and banking control analyses.
+- Orchestrated data workflows using Apache Airflow and Cosmos.
+- Containerized the environment using Docker and integrated Apache Superset for analytics.
+
+**Digital Transformation Intern | Commercial International Bank (CIB)**  
+*Summer 2026*
+
+- Ranked in the top 10% of 50+ interns in a comprehensive assessment covering banking, cybersecurity, and technology fundamentals.
+- Completed 40+ hours of structured banking and technology training.
+- Selected for a specialized Digital Transformation training track.
+- Gained exposure to fintech, digital banking, and enterprise technology initiatives.
+
+**AI & Machine Learning Intern | ACUD**  
+*Administrative Capital for Urban Development | Aug 2025 – Sep 2025*
+
+- Led an end-to-end face recognition pipeline for access control and identity verification across 3+ facilities.
+- Achieved a 25% improvement in power efficiency through predictive modeling for smart lighting.
+- Collaborated with cross-functional teams to explore AI applications in smart city development.
 
 ---
 
 ## Technical Skills
 
-### Programming
+**Programming Languages**
+- Python, SQL, Java, C, C++
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Artificial Intelligence & Machine Learning**
+- PyTorch, TensorFlow, Scikit-learn
+- XGBoost, LightGBM, CatBoost
+- OpenCV, SHAP, Optuna
+- Deep Learning, NLP, Reinforcement Learning
+- Feature Engineering, Model Evaluation
 
-### Artificial Intelligence & Machine Learning
+**Data Engineering**
+- PostgreSQL, SQL
+- dbt, Apache Airflow, Apache Spark
+- Data Warehousing, ETL/ELT Pipelines
+- Data Modeling, Data Quality
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+**Backend & Software Engineering**
+- FastAPI, Django, REST APIs
+- Object-Oriented Programming
+- Software Architecture, System Design
+- Java, Maven
 
-### Data Engineering
+**MLOps & Development Tools**
+- Docker, MLflow, DVC
+- Git, GitHub, GitHub Actions
+- Streamlit, Apache Superset
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694A?style=for-the-badge&logo=dbt&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Data Science & Analytics
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-### Backend & MLOps
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Data Science & Analytics**
+- Pandas, NumPy, Matplotlib, Plotly
 
 ---
 
 ## Featured Projects
 
-### Credit Risk Prediction — Stacking Ensemble ML System
+### 1. RAHHAL — Trustworthy AI Travel Agent
+**[Repository](https://github.com/Joo-Sebaii/RAHHAL)**
 
-An end-to-end machine learning system for predicting serious loan delinquency across **150,000 borrowers**.
+An adaptive AI travel agent designed to generate personalized, dynamic, and trustworthy travel plans.
 
-- Engineered 11 predictive features and applied VIF-based feature selection
-- Developed XGBoost, LightGBM, and CatBoost models
-- Optimized models using Optuna
-- Built a stacking ensemble with Logistic Regression as the meta-learner
-- Applied SMOTE exclusively within cross-validation folds to prevent data leakage
-- Achieved **0.8588 ROC-AUC** and **0.3558 PR-AUC**
-- Used SHAP and Partial Dependence Plots for model interpretability
+- Developing an evidence-grounded AI agent for personalized travel planning.
+- Integrating structured place information and user-generated reviews.
+- Exploring review reliability, sentiment analysis, and semantic representations.
+- Designing constraint-based itinerary optimization.
+- Building a modular backend and data architecture.
 
-**Technologies:** Python, Scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, SHAP, Pandas, NumPy
+**Technologies:** Python, PostgreSQL, FastAPI, Streamlit, Docker, NLP, OR-Tools, LLMs.
 
-[View Project](https://drive.google.com/drive/u/0/folders/1GFL6IK25YF2PRpH3voIaVQzdHbS-zFwr)
+*Graduation Project — In Development.*
 
+### 2. Walmart Demand Intelligence — Deep Learning & MLOps
+**[Repository](https://github.com/Joo-Sebaii/walmart-demand-intelligence)**
 
-### M5 Demand Forecasting — MLOps-Driven Deep Learning Pipeline
+An end-to-end retail demand forecasting platform based on the M5 Forecasting dataset.
 
-A deep learning time-series forecasting project focused on predicting unit sales at store-item level.
+- Developing deep learning architectures for multi-horizon time-series forecasting.
+- Benchmarking LSTM, GRU, Seq2Seq, and Temporal Convolutional Networks.
+- Implementing experiment tracking and model versioning.
+- Designing reproducible ML pipelines and automated workflows.
+- Building production-oriented model serving and monitoring components.
 
-- Implementing LSTM/GRU, Seq2Seq LSTM, and TCN architectures
-- Benchmarking deep learning models against baseline approaches
-- Using DVC for dataset and model versioning
-- Tracking experiments with MLflow
-- Implementing CI/CD with GitHub Actions
-- Building model serving with FastAPI and Docker
-- Integrating Evidently AI for model and data drift monitoring
+**Technologies:** Python, PyTorch, DVC, MLflow, FastAPI, Docker, GitHub Actions, Airflow.
 
-**Technologies:** Python, PyTorch, DVC, MLflow, FastAPI, Docker, GitHub Actions, Evidently AI, Airflow
+### 3. Credit Risk Prediction — Stacking Ensemble ML System
+**[Repository](https://github.com/Joo-Sebaii/credit-risk-prediction)**
 
-[View Project](https://github.com/Joo-Sebaii/m5-demand-forecasting)
+An end-to-end machine learning system predicting serious loan delinquency across 150,000 borrowers.
 
+- Engineered 11 predictive features and performed VIF-based feature selection.
+- Developed XGBoost, LightGBM, and CatBoost models.
+- Optimized models using 50 Optuna trials per model.
+- Implemented a stacking ensemble with Logistic Regression as the meta-learner.
+- Applied SMOTE exclusively within cross-validation folds to prevent data leakage.
+- Achieved **0.8588 ROC-AUC and 0.3558 PR-AUC**.
+- Applied SHAP and Partial Dependence Plots for model interpretability.
 
-### Core Banking Data Engineering Platform
+**Technologies:** Python, Scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, SHAP.
 
-An end-to-end data engineering platform designed around core banking data.
+### 4. SmartRescue — Smart City Emergency Response System
+**[Repository](https://github.com/Joo-Sebaii/SmartRescue-2027)**
 
-- Designed a normalized **3NF relational data model**
-- Built transformations using dbt
-- Implemented data-quality and integrity tests
-- Developed SQL-based data validation and control analyses
-- Orchestrated workflows using Apache Airflow and Cosmos
-- Containerized the environment using Docker
-- Connected processed datasets to Apache Superset for analytics
+A Java-based emergency response management system designed to coordinate incident reporting, verification, ambulance dispatch, and hospital patient transfers.
 
-**Technologies:** PostgreSQL, SQL, dbt, Apache Airflow, Docker, Apache Superset
+- Designed a layered Model-Service-Repository architecture.
+- Applied OOP principles, inheritance, encapsulation, and composition.
+- Implemented emergency workflow and incident status management.
+- Developed ambulance availability and hospital capacity validation.
+- Implemented CSV-based persistence and object relationship restoration.
 
-[View Project](https://github.com/Joo-Sebaii/banking-data-engineering)
+**Technologies:** Java, OOP, Maven, Software Architecture, CSV Persistence, Git.
 
+### 5. CollectiveMind — Collective Intelligence & Multi-Agent Systems
+**[Repository](https://github.com/Joo-Sebaii/CollectiveMind)**
 
-### Intelligent Agent Navigation & Decision-Making
+A collection of simulations exploring collective intelligence, swarm behavior, and emergent phenomena.
 
-A reinforcement learning environment for evaluating autonomous agent decision-making in a grid-based warehouse environment.
+- Exploring decentralized agent interactions.
+- Investigating collective decision-making mechanisms.
+- Simulating swarm behavior and emergent patterns.
+- Studying how local agent interactions produce global behavior.
 
-- Implemented Random, Memory-Based, and Heuristic baseline agents
-- Developed a Q-Learning agent
-- Evaluated performance across 100+ simulation runs
-- Improved goal-reaching success rate by 35% compared with rule-based baselines
+**Technologies:** Python, Multi-Agent Systems, Agent-Based Modeling, Simulation.
 
-**Technologies:** Python, NumPy, Q-Learning, Reinforcement Learning, OOP
+### 6. Core Banking Data Engineering Platform
+**[Repository](https://github.com/Joo-Sebaii/banking-data-engineering)**
 
-[View Project](https://github.com/Joo-Sebaii/intelligent-agent-navigation-ai)
+An end-to-end data engineering platform built around core banking datasets.
 
+- Designed a normalized 3NF relational data model.
+- Developed modular dbt transformations and data-quality tests.
+- Implemented SQL-based integrity and control analyses.
+- Orchestrated workflows using Apache Airflow and Cosmos.
+- Containerized the environment using Docker.
+- Integrated Apache Superset for analytics and dashboarding.
 
-### Car Rental Management System
+**Technologies:** PostgreSQL, SQL, Python, dbt, Apache Airflow, Docker, Apache Superset.
 
-A team-based software engineering project implementing a complete car rental lifecycle.
+### 7. Intelligent Agent Navigation & Decision-Making
+**[Repository](https://github.com/Joo-Sebaii/intelligent-agent-navigation-ai)**
 
-- Led a team of 5 developers
-- Designed an object-oriented architecture
-- Implemented modular backend components
-- Coordinated collaborative development using Git
-- Managed integration and task distribution throughout the project
+A reinforcement learning environment for evaluating autonomous agents in a grid-based warehouse simulation.
 
-**Technologies:** Java, OOP, Git, Software Engineering
+- Implemented Random, Memory-Based, and Heuristic baseline agents.
+- Developed a Q-Learning agent.
+- Evaluated performance across 100+ simulation runs.
+- Improved goal-reaching success rate by 35% compared with rule-based baselines.
 
-[View Project](https://github.com/Sama12340/Car-Rental-Management-System)
+**Technologies:** Python, NumPy, Matplotlib, Q-Learning, Reinforcement Learning.
 
+### 8. From Agents to Emergence
+**[Repository](https://github.com/Joo-Sebaii/From-Agents-to-Emergence)**
 
-### TED Talks Recommender System
+An exploration of search algorithms, Bayesian learning, and emergent behavior through agent-based modeling.
 
-A content-based recommendation system built using TED Talk transcripts.
+**Technologies:** Python, Bayesian Learning, Search Algorithms, Agent-Based Modeling.
 
-- Processed and represented 2,000+ TED Talk transcripts
-- Implemented TF-IDF vectorization
-- Used cosine similarity for content matching
-- Applied Pearson correlation for ranking recommendations
+---
 
-**Technologies:** Python, Scikit-learn, NLP, Pandas
+## Additional Projects
 
-[View Project](https://github.com/Joo-Sebaii/ted-talks-recommender)
+| Project | Description | Technologies |
+|---|---|---|
+| [Warehouse Robots GA-PSO](https://github.com/Joo-Sebaii/warehouse-robots-ga-pso) | Multi-robot task allocation and optimization | Python, GA, PSO |
+| [TED Talks Recommender](https://github.com/Joo-Sebaii/ted-talks-recommender) | Content-based recommendation using 2,000+ transcripts | Python, NLP, Scikit-learn |
+
+---
+
+## Education
+
+**Bachelor of Computer Science (Artificial Intelligence Pathway)**
+
+University of Hertfordshire — Hosted by Global Academic Foundation  
+October 2023 – Expected June 2027
+
+**GPA:** 3.61 / 4.0
+
+**Honors:** 100 Dreams for the Future Scholarship
+
+---
+
+## Leadership & Activities
+
+**Student Representative | University of Hertfordshire**  
+*October 2024 – September 2025*
+
+- Represented 200+ students as a liaison between students and faculty.
+- Organized four structured feedback sessions per academic term.
+- Contributed to three policy recommendations adopted in committee reviews.
 
 ---
 
 ## Current Focus
 
-I'm currently focused on strengthening my skills in:
-
 - Machine Learning Engineering
-- Deep Learning
-- MLOps and ML lifecycle management
-- Data Engineering and Data Warehousing
-- Production-ready AI systems
-- AI agents and intelligent decision-making
-- Software architecture and scalable systems
+- Deep Learning & Neural Networks
+- Production ML Systems & MLOps
+- Multi-Agent Systems & AI Agents
+- Trustworthy and Explainable AI
+- Data Engineering & Modern Data Platforms
+- Scalable Software Architecture
 
 ---
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Joo-Sebaii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+<div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Joo-Sebaii&theme=dark&hide_border=false)
+<img src="https://github-readme-stats.vercel.app/api?username=Joo-Sebaii&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Joo-Sebaii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joo-Sebaii&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
----
+<img src="https://streak-stats.demolab.com?user=Joo-Sebaii&theme=tokyonight&hide_border=true" />
 
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-el-sebaai-757309289/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joo-Sebaii)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:y.mohamed.tech@gmail.com)
+</div>
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=Joo-Sebaii&color=0)
+## Let's Connect
+
+I'm always interested in connecting with people working on Artificial Intelligence, Machine Learning, Data Engineering, and Software Development.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/youssef-el-sebaai-757309289)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Joo-Sebaii)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:y.mohamed.tech@gmail.com)
+
+</div>
