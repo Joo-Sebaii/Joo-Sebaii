@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=220&section=header&text=YOUSSEF%20MOHAMED%20MAHMOUD&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Data%20Engineering%20%7C%20Software%20Engineering&descAlignY=58&descSize=15" width="100%" alt="Profile header" />
+<h1>Youssef Mohamed Mahmoud</h1>
+
+<p><b>AI &amp; Machine Learning · Data Engineering · Software Engineering</b></p>
 
 <a href="https://github.com/Joo-Sebaii">
 <img src="https://img.shields.io/badge/GitHub-Joo--Sebaii-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -343,9 +345,5 @@ Engineering, and Software Development.
 </a> <a href="https://github.com/Joo-Sebaii">
 <img src="https://img.shields.io/badge/GitHub-Joo--Sebaii-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
